@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puppala Rishitha | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h2 class="logo">Rishitha</h2>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="hero">
+    <h1>Puppala Rishitha</h1>
+    <h3>Full Stack Developer</h3>
+    <p>
+      A Full Stack Developer skilled in HTML, CSS, JavaScript, Python, Java, and Node.js.
+      Experienced in databases, version control, and deployment to deliver end-to-end solutions.
+    </p>
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+      <h3>Vaagdevi College of Engineering</h3>
+      <p>B.Tech — CGPA: 8.15</p>
+      <span>Expected Graduation: April 2027</span>
+    </div>
+
+    <div class="card">
+      <h3>Sri Medha V Junior College</h3>
+      <p>Intermediate — 83.3%</p>
+      <span>March 2023</span>
+    </div>
+
+    <div class="card">
+      <h3>Wisdom High School</h3>
+      <p>GPA: 10.0 / 10.0</p>
+      <span>March 2021</span>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Multi-Class Diagnosis Using Deep Neural Network</h3>
+      <span>Mar 2025 – May 2025</span>
+      <ul>
+        <li>Developed EyeDeep-Net for multi-eye disease diagnosis</li>
+        <li>Used CNN for feature extraction from fundus images</li>
+        <li>Benchmarked performance with baseline models</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <span>Python</span>
+      <span>MySQL</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>ReactJS</span>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>AWS Certified Cloud Practitioner</li>
+      <li>IBM SkillBuild Artificial Intelligence</li>
+      <li>Hashgraph Developer Course</li>
+      <li>HackerRank Python Certificate</li>
+      <li>Innovation Ambassador</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>📍 Warangal, Telangana - 506002</p>
+    <p>📞 +91 7075974225</p>
+    <p>✉️ rishirishitha162@gmail.com</p>
+
+    <div class="links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Credly</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      I hereby declare that this portfolio is prepared by me and reflects my skills and achievements accurately.
+    </p>
+    <p>© 2026 Puppala Rishitha</p>
+  </footer>
+</body>
+</html>
